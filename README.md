@@ -1,2 +1,0 @@
-# calculator
-A calc machine
